@@ -25,7 +25,11 @@ class LoginDetailPage extends StatelessWidget {
                     color: Style.whiteTextColor,
                   ),
                 ),
-                const SizedBox(height: 8),
+
+                
+                const SizedBox(height: 8), 
+
+
                 Text(
                   "Введите адрес электронной почты.\n Мы отправим вам код верификации.",
                   style: TextStyle(
